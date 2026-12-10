@@ -130,3 +130,4 @@ jobs:
           echo "订阅地址：https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/nodes.txt"
           echo "仪表盘：  https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/"
 # fork activation 2026-12-02
+# re-register schedule 2026-12-10
